@@ -146,6 +146,8 @@ flowchart LR
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#1](https://github.com/RobbanaAmenallah/EscapeRoom-MonteCarloEtJeux/pull/1) in [RobbanaAmenallah/EscapeRoom-MonteCarloEtJeux](https://github.com/RobbanaAmenallah/EscapeRoom-MonteCarloEtJeux)
+2. 💪 Opened PR [#1](https://github.com/RobbanaAmenallah/EscapeRoom-MonteCarloEtJeux/pull/1) in [RobbanaAmenallah/EscapeRoom-MonteCarloEtJeux](https://github.com/RobbanaAmenallah/EscapeRoom-MonteCarloEtJeux)
 <!--END_SECTION:activity-->
 
 ---
